@@ -1,0 +1,5 @@
+fastapi[standard]==0.110.0
+sqlalchemy==2.0.28
+pytest==8.1.1
+pydantic==2.6.4
+cors==1.0.1

@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./backend
+    container_name: ticket-triage-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data # For SQLite persistency
+    environment:
+      - SQLALCHEMY_DATABASE_URL=sqlite:////app/data/tickets.db
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: ticket-triage-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend

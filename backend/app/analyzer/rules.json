@@ -1,0 +1,10 @@
+{
+    "categories": {
+        "Billing": ["refund", "invoice", "payment", "charged", "bill", "money", "credit card"],
+        "Technical": ["error", "bug", "crash", "not working", "glitch", "broken", "failed"],
+        "Account": ["login", "password", "account", "signup", "sign in", "reset", "email"],
+        "Feature Request": ["feature", "request", "improve", "addition", "wish", "idea"]
+    },
+    "urgency": ["urgent", "asap", "immediately", "down", "broken", "critical", "emergency"],
+    "security": ["hack", "breach", "security", "vulnerability", "stolen", "unauthorized"]
+}
